@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>The Karmic Universe - Premium Digital Technology Solutions | Web Development & Digital Marketing</title>
+    <meta name="description" content="Transform your business with cutting-edge technology solutions. The Karmic Universe offers expert web development, mobile apps, digital marketing, and innovative tech solutions.">
+    <meta name="keywords" content="web development, mobile app development, digital marketing, software development, UI/UX design, tech solutions">
+    <meta name="author" content="The Karmic Universe">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="The Karmic Universe - Premium Digital Technology Solutions">
+    <meta property="og:description" content="Transform your business with cutting-edge technology solutions designed to enhance your operations and drive growth.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thekarmicuniverse.com">
+    <meta property="og:image" content="./assets/images/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Karmic Universe - Premium Digital Technology Solutions">
+    <meta name="twitter:description" content="Transform your business with cutting-edge technology solutions.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/animations.css">
+    
+    <!-- AOS Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "The Karmic Universe",
+        "url": "https://thekarmicuniverse.com",
+        "logo": "./assets/images/logo.png",
+        "description": "Premium digital technology solutions provider specializing in web development, mobile apps, and digital marketing.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "E- 703, Vaishnodevi Sky, Jahangirpura Road",
+            "addressLocality": "Vanakla, Surat",
+            "addressRegion": "Gujarat",
+            "addressCountry": "IN"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91 91575-83355",
+            "contactType": "Customer Service",
+            "email": "swapnil@thekarmicuniverse.com"
+        },
+        "sameAs": [
+            "https://facebook.com/thekarmicuniverse",
+            "https://instagram.com/thekarmicuniverse",
+            "https://linkedin.com/company/thekarmicuniverse"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay">
+        <img src="./assets/images/logo.png" alt="The Karmic Universe" class="loading-logo" style="width: 200px;">
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html">
+                <img src="./assets/images/logo.png" alt="The Karmic Universe Logo" class="logo">
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="contact.html" class="btn btn-primary">Get Started</a></li>
+            </ul>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <h1 class="hero-title letter-animate">
+                    Creative Digital Solutions for Modern Businesses
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Transform your business with cutting-edge technology solutions designed to enhance your operations, improve user experience, and accelerate growth. We turn ideas into digital reality.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="contact.html" class="btn btn-primary">Get Started</a>
+                    <a href="projects.html" class="btn btn-outline">View Our Work</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down" style="color: var(--accent-orange); font-size: 2rem;"></i>
+        </div>
+    </section>
+
+    <!-- Tech Intro Section -->
+    <section style="background: var(--dark-gradient); padding: 80px 0;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                <div data-aos="fade-right">
+                    <h2 class="text-gradient-animate" style="font-size: 3.5rem; margin-bottom: 2rem;">
+                        Tech <span id="rotating-words" class="typing-text" aria-live="polite" style="color: var(--accent-orange);"></span>
+                    </h2>
+                    <p style="font-size: 1.2rem; line-height: 1.8;">
+                        At The Karmic Universe, we believe in creating impactful, futuristic digital solutions that align with your brand. 
+                        Our journey has been built on a foundation of creativity, innovation, and a deep commitment to understanding 
+                        your online presence and streamline operations.
+                    </p>
+                </div>
+                <div data-aos="fade-left">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3 style="font-size: 1.3rem;">Technology Development</h3>
+                            <p style="font-size: 0.95rem;">Cutting-edge software solutions tailored for your growth.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <h3 style="font-size: 1.3rem;">Digital Marketing</h3>
+                            <p style="font-size: 0.95rem;">Data-driven strategies to boost your online presence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section id="services" class="compact-section" style="background: var(--deep-black);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p class="subtitle">Empowering Your Brand in the Digital Landscape</p>
+                <h2>Our Comprehensive Services</h2>
+                <p style="max-width: 900px; margin: 0 auto; font-size: 1.1rem;">
+                    The Karmic Universe offers a wide range of services designed to enhance your brand's presence and performance in the digital world. 
+                    From strategy to execution, we provide solutions tailored to meet your specific needs.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card animated-gradient-bg" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Software Development</h3>
+                    <p>Custom software solutions that streamline your operations and drive efficiency for your business.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Innovative mobile apps designed to reach your audience wherever they are.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Tailored websites crafted to elevate your brand, enhance user experience, and create a lasting online impact.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX</h3>
+                    <p>Seamless, visually engaging designs that captivate users.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Data-driven strategies to boost your online presence and drive measurable results.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-ad"></i>
+                    </div>
+                    <h3>PPC Ads</h3>
+                    <p>Targeted and impactful PPC ad campaigns to maximize reach and ROI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Preview Section -->
+    <section class="compact-section" style="background: var(--dark-gradient);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p class="subtitle">Transforming Visions into Digital Reality</p>
+                <h2>Our Impactful Projects</h2>
+                <p style="max-width: 900px; margin: 0 auto;">
+                    At The Karmic Universe, our projects embody creativity, innovation, and a deep understanding of digital tech trends. 
+                    Each project is a testament to our commitment to innovative solutions that elevate brand identities and engage audiences.
+                </p>
+            </div>
+
+            <!-- Projects Swiper Slider -->
+            <div class="swiper projectsSwiper" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="project-card">
+                            <img src="./assets/images/projects/finosauras.jpg" alt="Finosauras Project">
+                            <div class="project-overlay">
+                                <h3>Finosauras</h3>
+                                <p>Data-driven expense tracking solution for personal finance management.</p>
+                                <a href="projects.html" class="btn btn-primary" style="margin-top: 1rem;">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="project-card">
+                            <img src="./assets/images/projects/ibmedu.jpg" alt="IBMEDU Project">
+                            <div class="project-overlay">
+                                <h3>IBMEDU</h3>
+                                <p>Innovative educational platform for modern learning experiences.</p>
+                                <a href="projects.html" class="btn btn-primary" style="margin-top: 1rem;">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="project-card">
+                            <img src="./assets/images/projects/noble-aspect.jpg" alt="Noble Aspect Project">
+                            <div class="project-overlay">
+                                <h3>Noble Aspect</h3>
+                                <p>Unleash brand's potential with cutting-edge digital marketing.</p>
+                                <a href="projects.html" class="btn btn-primary" style="margin-top: 1rem;">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="project-card">
+                            <img src="./assets/images/projects/nandooji.jpg" alt="Nandooji Project">
+                            <div class="project-overlay">
+                                <h3>Nandooji</h3>
+                                <p>Flavors of Home - Premium food delivery experience.</p>
+                                <a href="projects.html" class="btn btn-primary" style="margin-top: 1rem;">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Clients Logo Slider -->
+    <section style="background: var(--deep-black); padding: 60px 0;">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p class="subtitle">Trusted By</p>
+                <h2>Our Clients</h2>
+            </div>
+            
+            <div class="swiper clientsSwiper" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper" style="align-items: center;">
+                    <div class="swiper-slide" style="display: flex; justify-content: center; align-items: center;">
+                        <img src="./assets/images/clients/ardits.png" alt="Ardits" style="max-width: 150px; filter: grayscale(100%); opacity: 0.6; transition: all 0.4s;">
+                    </div>
+                    <div class="swiper-slide" style="display: flex; justify-content: center; align-items: center;">
+                        <img src="./assets/images/clients/finosauras.png" alt="Finosauras" style="max-width: 150px; filter: grayscale(100%); opacity: 0.6; transition: all 0.4s;">
+                    </div>
+                    <div class="swiper-slide" style="display: flex; justify-content: center; align-items: center;">
+                        <img src="./assets/images/clients/ibmedu.png" alt="IBMEDU" style="max-width: 150px; filter: grayscale(100%); opacity: 0.6; transition: all 0.4s;">
+                    </div>
+                    <div class="swiper-slide" style="display: flex; justify-content: center; align-items: center;">
+                        <img src="./assets/images/clients/nandooji.png" alt="Nandooji" style="max-width: 150px; filter: grayscale(100%); opacity: 0.6; transition: all 0.4s;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Short Section -->
+    <section style="background: var(--dark-gradient);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                <div data-aos="fade-right">
+                    <img src="./assets/images/about-tech.jpg" alt="About The Karmic Universe" class="zoom-image" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-card);">
+                </div>
+                <div data-aos="fade-left">
+                    <p class="subtitle" style="color: var(--accent-orange);">ABOUT US</p>
+                    <h2 style="margin-bottom: 1.5rem;">Empowering Businesses with Innovative Tech Solutions for a Transformative Future</h2>
+                    <p style="margin-bottom: 2rem;">
+                        Transform your business with cutting-edge technology solutions designed to enhance your operations, improve user 
+                        experience, and accelerate growth. Partner with us to navigate the latest tech innovations and stay ahead of a rapidly 
+                        changing digital landscape.
+                    </p>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                        <div>
+                            <h3 class="counter" data-target="30">0</h3>
+                            <p style="color: var(--accent-orange); font-weight: 600;">Projects Completed</p>
+                        </div>
+                        <div>
+                            <h3 class="counter" data-target="100">0</h3>
+                            <p style="color: var(--accent-orange); font-weight: 600;">Happy Clients</p>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Slider -->
+    <section style="background: var(--deep-black);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p class="subtitle">What Our Clients Say</p>
+                <h2>Testimonials</h2>
+            </div>
+
+            <div class="swiper testimonialsSwiper" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div style="background: rgba(26, 26, 26, 0.6); backdrop-filter: blur(10px); padding: 3rem; border-radius: var(--radius-lg); border: 1px solid rgba(255, 90, 31, 0.2); max-width: 800px; margin: 0 auto;">
+                            <p style="font-size: 1.3rem; font-style: italic; margin-bottom: 2rem; line-height: 1.8;">
+                                "Working with The Karmic Universe was a game-changer for our business. They have a rare talent for understanding our needs and 
+                                delivered a tech solution that improved our efficiency and customer experiences."
+                            </p>
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="width: 60px; height: 60px; background: var(--orange-gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700;">
+                                    R
+                                </div>
+                                <div>
+                                    <h4 style="margin: 0; color: var(--white);">Rahul H.</h4>
+                                    <p style="margin: 0; color: var(--accent-orange); font-size: 0.9rem;">CEO, Tech Startup</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div style="background: rgba(26, 26, 26, 0.6); backdrop-filter: blur(10px); padding: 3rem; border-radius: var(--radius-lg); border: 1px solid rgba(255, 90, 31, 0.2); max-width: 800px; margin: 0 auto;">
+                            <p style="font-size: 1.3rem; font-style: italic; margin-bottom: 2rem; line-height: 1.8;">
+                                "The team at The Karmic Universe transformed our vision into reality. Their expertise in digital marketing and web development 
+                                helped us reach new heights and connect with our audience effectively."
+                            </p>
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="width: 60px; height: 60px; background: var(--orange-gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700;">
+                                    P
+                                </div>
+                                <div>
+                                    <h4 style="margin: 0; color: var(--white);">Priya S.</h4>
+                                    <p style="margin: 0; color: var(--accent-orange); font-size: 0.9rem;">Marketing Director</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2 data-aos="fade-up">Unlock Your Brand's Potential with Advanced Tech Solutions</h2>
+            <p data-aos="fade-up" data-aos-delay="100">
+                Transform your business and accelerate growth with cutting-edge technology solutions designed to enhance your operations, 
+                improve user experience, and stay ahead in a rapidly changing digital landscape.
+            </p>
+            <a href="contact.html" class="btn" data-aos="fade-up" data-aos-delay="200">Get Started Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="./assets/images/logo.png" alt="The Karmic Universe" style="width: 150px; margin-bottom: 1.5rem;">
+                    <p>Escape the confusion of the online jungle and rise to success with our expert digital marketing solutions.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Service</a></li>
+                        <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blogs</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Visit Us</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <i class="fas fa-map-marker-alt" style="color: var(--accent-orange);"></i>
+                            E- 703, Vaishnodevi Sky, Jahangirpura Road, Vanakla, Surat.
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt" style="color: var(--accent-orange);"></i>
+                            354, Dr Rajkumar Rd, 6th Block, Rajaji Nagar Industrial Town, Rajajinagar, Bengaluru, Karnataka 560010
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" style="color: var(--accent-orange);"></i>
+                            +91 91575-83355
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" style="color: var(--accent-orange);"></i>
+                            swapnil@thekarmicuniverse.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright 2024 © All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919157583355" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp" style="font-size: 2rem; color: white;"></i>
+    </a>
+
+    <!-- Scripts -->
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="./js/main.js"></script>
+    <script src="./js/animations.js"></script>
+</body>
+</html>

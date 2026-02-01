@@ -1,0 +1,46 @@
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs
+npm-debug.log*
+logs/
+*.log
+
+# Environment
+.env
+
+# Build
+dist/
+build/
+
+# OS files
+ehthumbs.db
+Icon
+
+# Optional IDEs
+.idea/
+
+# SASS cache
+.sass-cache/
+
+# Temporary
+*.tmp
+*.temp
+
+# Images backup
+*.psd
+
+# Packages
+*.tgz
+
+# Other
+coverage/

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Our Services - The Karmic Universe | Web Development, Digital Marketing & More</title>
+    <meta name="description" content="Explore our comprehensive digital services: Software Development, Mobile Apps, Website Development, UI/UX Design, Digital Marketing, and PPC Advertising.">
+    <meta name="keywords" content="web development services, mobile app development, digital marketing agency, UI UX design, software development">
+    <meta name="author" content="The Karmic Universe">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Our Services - The Karmic Universe">
+    <meta property="og:description" content="Comprehensive digital services to elevate your brand and drive growth.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thekarmicuniverse.com/services">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/animations.css">
+    
+    <!-- AOS Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay">
+        <img src="./assets/images/logo.png" alt="The Karmic Universe" class="loading-logo" style="width: 200px;">
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html">
+                <img src="./assets/images/logo.png" alt="The Karmic Universe Logo" class="logo">
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="contact.html" class="btn btn-primary">Get Started</a></li>
+            </ul>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-background">
+            <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content" style="text-align: center;" data-aos="fade-up">
+                <h1 class="hero-title">Services</h1>
+                <p class="hero-subtitle">Comprehensive digital solutions to elevate your brand</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Intro Section -->
+    <section style="background: var(--deep-black);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p class="subtitle">Empowering Your Brand in the Digital Landscape</p>
+                <h2>Our Comprehensive Services</h2>
+                <p style="max-width: 900px; margin: 0 auto; font-size: 1.1rem;">
+                    The Karmic Universe offers a wide range of services designed to enhance your brand's presence and performance in the 
+                    digital world. From strategy to execution, we provide solutions tailored to meet your specific needs, we combine innovative 
+                    technology with creative strategies to deliver impactful, data-driven results that drive your business growth and elevate 
+                    your brand to new heights.
+                </p>
+            </div>
+
+            <!-- Service Cards Grid -->
+            <div class="services-grid">
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Software Development</h3>
+                    <p>Custom software solutions that streamline your operations and drive efficiency for your business.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Innovative mobile apps designed to reach your audience wherever they are.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Tailored websites crafted to elevate your brand, enhance user experience, and create a lasting online impact.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX</h3>
+                    <p>Seamless, visually engaging designs that captivate users.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Data-driven strategies to boost your online presence and drive measurable results.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-ad"></i>
+                    </div>
+                    <h3>PPC Ads</h3>
+                    <p>Targeted and impactful PPC ad campaigns to maximize reach and ROI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Steps Section -->
+    <section style="background: var(--dark-gradient);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p class="subtitle">Our Approach</p>
+                <h2>How We Work</h2>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem; margin-top: 3rem;">
+                <div style="background: rgba(26, 26, 26, 0.6); backdrop-filter: blur(10px); padding: 2.5rem; border-radius: var(--radius-lg); border-left: 4px solid var(--accent-orange); position: relative;" data-aos="fade-up" data-aos-delay="100">
+                    <div style="width: 60px; height: 60px; background: var(--orange-gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 800; margin-bottom: 1.5rem;">
+                        01
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Discovery & Strategy</h3>
+                    <p>We dive deep into your brand to understand your goals and craft a customized strategy aligned with your vision.</p>
+                </div>
+
+                <div style="background: rgba(26, 26, 26, 0.6); backdrop-filter: blur(10px); padding: 2.5rem; border-radius: var(--radius-lg); border-left: 4px solid var(--accent-orange); position: relative;" data-aos="fade-up" data-aos-delay="200">
+                    <div style="width: 60px; height: 60px; background: var(--orange-gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 800; margin-bottom: 1.5rem;">
+                        02
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Creative Concept & Design</h3>
+                    <p>Bringing your vision to life with innovative, user-focused designs.</p>
+                </div>
+
+                <div style="background: rgba(26, 26, 26, 0.6); backdrop-filter: blur(10px); padding: 2.5rem; border-radius: var(--radius-lg); border-left: 4px solid var(--accent-orange); position: relative;" data-aos="fade-up" data-aos-delay="300">
+                    <div style="width: 60px; height: 60px; background: var(--orange-gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 800; margin-bottom: 1.5rem;">
+                        03
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Build & Implement</h3>
+                    <p>We develop, test, and implement digital solutions across all platforms.</p>
+                </div>
+
+                <div style="background: rgba(26, 26, 26, 0.6); backdrop-filter: blur(10px); padding: 2.5rem; border-radius: var(--radius-lg); border-left: 4px solid var(--accent-orange); position: relative;" data-aos="fade-up" data-aos-delay="400">
+                    <div style="width: 60px; height: 60px; background: var(--orange-gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 800; margin-bottom: 1.5rem;">
+                        04
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Launch & Growth</h3>
+                    <p>We launch your project and continue refining to drive ongoing growth and results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="background: var(--deep-black);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>FAQ</h2>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-question">
+                        <span>What services does The Karmic Universe offer?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer comprehensive digital services including Software Development, Mobile App Development, Website Development, UI/UX Design, Digital Marketing, and PPC Advertising. Our solutions are tailored to meet your specific business needs and drive growth.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <button class="faq-question">
+                        <span>How can I get started with your services?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Getting started is easy! Simply reach out to us via our contact form, email, or phone. We'll schedule a consultation to understand your requirements and create a customized solution that aligns with your business goals.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <button class="faq-question">
+                        <span>Do you offer customized solutions?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! Every business is unique, and we believe in creating tailored solutions that perfectly match your brand identity, target audience, and business objectives. We work closely with you to ensure the final product exceeds your expectations.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <button class="faq-question">
+                        <span>What is your pricing structure?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our pricing varies based on project scope, complexity, and timeline. We offer flexible pricing models including fixed-price projects, hourly rates, and retainer packages. Contact us for a detailed quote based on your specific requirements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <button class="faq-question">
+                        <span>Can you help with digital marketing for an existing website?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We provide comprehensive digital marketing services for existing websites including SEO optimization, social media marketing, content marketing, PPC advertising, and email marketing campaigns to boost your online presence and drive conversions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                    <button class="faq-question">
+                        <span>What technologies do you specialize in?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We specialize in modern web technologies including React, Node.js, Python, PHP, and cloud platforms like AWS and Azure. For mobile development, we use React Native and Flutter to build cross-platform applications that deliver exceptional user experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2 data-aos="fade-up">Unlock Your Brand's Potential with Advanced Tech Solutions</h2>
+            <p data-aos="fade-up" data-aos-delay="100">
+                Transform your business and accelerate growth with cutting-edge technology solutions.
+            </p>
+            <a href="contact.html" class="btn" data-aos="fade-up" data-aos-delay="200">Get Started Today</a>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section style="background: var(--deep-black);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Get in Touch with Us</h2>
+                <p>Ready to start your project? Reach out to us and let's transform your digital presence now.</p>
+            </div>
+
+            <div style="max-width: 600px; margin: 0 auto;">
+                <form id="contactForm" data-aos="fade-up" data-aos-delay="200">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+                        <input type="text" name="first_name" placeholder="First Name" required style="padding: 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-sm); color: var(--white); font-size: 1rem;">
+                        <input type="text" name="last_name" placeholder="Last Name" required style="padding: 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-sm); color: var(--white); font-size: 1rem;">
+                    </div>
+                    <input type="email" name="email" placeholder="Email" required style="width: 100%; padding: 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-sm); color: var(--white); font-size: 1rem; margin-bottom: 1.5rem;">
+                    <input type="tel" name="phone" placeholder="Phone Number" required style="width: 100%; padding: 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-sm); color: var(--white); font-size: 1rem; margin-bottom: 1.5rem;">
+                    <select name="service" required style="width: 100%; padding: 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-sm); color: var(--white); font-size: 1rem; margin-bottom: 1.5rem;">
+                        <option value="">Select Services</option>
+                        <option value="software-development">Software Development</option>
+                        <option value="mobile-app">Mobile App Development</option>
+                        <option value="website-development">Website Development</option>
+                        <option value="ui-ux">UI/UX Design</option>
+                        <option value="digital-marketing">Digital Marketing</option>
+                        <option value="ppc-ads">PPC Ads</option>
+                    </select>
+                    <textarea name="message" placeholder="Message" rows="6" required style="width: 100%; padding: 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-sm); color: var(--white); font-size: 1rem; margin-bottom: 1.5rem; resize: vertical;"></textarea>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="./assets/images/logo.png" alt="The Karmic Universe" style="width: 150px; margin-bottom: 1.5rem;">
+                    <p>Escape the confusion of the online jungle and rise to success with our expert digital marketing solutions.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Service</a></li>
+                        <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blogs</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Visit Us</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <i class="fas fa-map-marker-alt" style="color: var(--accent-orange);"></i>
+                            E- 703, Vaishnodevi Sky, Jahangirpura Road, Vanakla, Surat.
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt" style="color: var(--accent-orange);"></i>
+                            354, Dr Rajkumar Rd, 6th Block, Rajaji Nagar Industrial Town, Rajajinagar, Bengaluru, Karnataka 560010
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" style="color: var(--accent-orange);"></i>
+                            +91 91575-83355
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" style="color: var(--accent-orange);"></i>
+                            swapnil@thekarmicuniverse.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright 2024 © All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919157583355" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp" style="font-size: 2rem; color: white;"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/animations.js"></script>
+    <script src="./js/form.js"></script>
+</body>
+</html>

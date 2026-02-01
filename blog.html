@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Blog - The Karmic Universe | Tech Insights & Digital Marketing Tips</title>
+    <meta name="description" content="Explore our latest insights on web development, digital marketing, technology trends, and business growth strategies.">
+    <meta name="keywords" content="tech blog, digital marketing blog, web development tips, business insights">
+    <meta name="author" content="The Karmic Universe">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Blog - The Karmic Universe">
+    <meta property="og:description" content="Explore insights on technology, digital marketing, and business growth.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thekarmicuniverse.com/blog">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/animations.css">
+    
+    <!-- AOS Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay">
+        <img src="./assets/images/logo.png" alt="The Karmic Universe" class="loading-logo" style="width: 200px;">
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html">
+                <img src="./assets/images/logo.png" alt="The Karmic Universe Logo" class="logo">
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="contact.html" class="btn btn-primary">Get Started</a></li>
+            </ul>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-background">
+            <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content" style="text-align: center;" data-aos="fade-up">
+                <h1 class="hero-title">Blogs</h1>
+                <p class="hero-subtitle">Insights, trends, and expert perspectives on digital innovation</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Cards Section -->
+    <section style="background: var(--deep-black);">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- Blog Card 1 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="./assets/images/blog/ai-saas.jpg" alt="AI-Powered SaaS" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-orange); font-size: 1.8rem; margin-bottom: 1rem;">THE FUTURE OF AI-POWERED SAAS: REVOLUTIONIZING BUSINESS OPERATIONS</h3>
+                    <p style="font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                        Follow Us On Instagram Whatsapp Recent Post Blog The Future of AI-Powered SaaS: Revolutionizing Business...
+                    </p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+
+                <!-- Blog Card 2 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="./assets/images/blog/digital-marketing.jpg" alt="Digital Marketing" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-orange); font-size: 1.8rem; margin-bottom: 1rem;">MASTERING DIGITAL MARKETING IN 2024</h3>
+                    <p style="font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                        Discover the latest strategies and trends in digital marketing that are shaping the future of online business growth and customer engagement.
+                    </p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+
+                <!-- Blog Card 3 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="./assets/images/blog/web-dev.jpg" alt="Web Development" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-orange); font-size: 1.8rem; margin-bottom: 1rem;">MODERN WEB DEVELOPMENT: BEST PRACTICES</h3>
+                    <p style="font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                        Explore the latest web development technologies and frameworks that are transforming how we build digital experiences.
+                    </p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+
+                <!-- Blog Card 4 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="./assets/images/blog/ui-ux.jpg" alt="UI/UX Design" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-orange); font-size: 1.8rem; margin-bottom: 1rem;">THE ART OF UI/UX DESIGN</h3>
+                    <p style="font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                        Learn how exceptional user interface and user experience design can transform your digital products and boost customer satisfaction.
+                    </p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+
+                <!-- Blog Card 5 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="./assets/images/blog/mobile-apps.jpg" alt="Mobile Apps" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-orange); font-size: 1.8rem; margin-bottom: 1rem;">MOBILE APP DEVELOPMENT TRENDS</h3>
+                    <p style="font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                        Stay ahead of the curve with insights into the latest mobile application development trends and technologies shaping the industry.
+                    </p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+
+                <!-- Blog Card 6 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="./assets/images/blog/business-growth.jpg" alt="Business Growth" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--accent-orange); font-size: 1.8rem; margin-bottom: 1rem;">SCALING YOUR BUSINESS WITH TECHNOLOGY</h3>
+                    <p style="font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                        Discover how leveraging the right technology solutions can accelerate your business growth and operational efficiency.
+                    </p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="./assets/images/logo.png" alt="The Karmic Universe" style="width: 150px; margin-bottom: 1.5rem;">
+                    <p>Escape the confusion of the online jungle and rise to success with our expert digital marketing solutions.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Service</a></li>
+                        <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blogs</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Visit Us</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <i class="fas fa-map-marker-alt" style="color: var(--accent-orange);"></i>
+                            E- 703, Vaishnodevi Sky, Jahangirpura Road, Vanakla, Surat.
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt" style="color: var(--accent-orange);"></i>
+                            354, Dr Rajkumar Rd, 6th Block, Rajaji Nagar Industrial Town, Rajajinagar, Bengaluru, Karnataka 560010
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" style="color: var(--accent-orange);"></i>
+                            +91 91575-83355
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" style="color: var(--accent-orange);"></i>
+                            swapnil@thekarmicuniverse.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright 2024 © All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919157583355" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp" style="font-size: 2rem; color: white;"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/animations.js"></script>
+</body>
+</html>
